@@ -1,0 +1,19 @@
+{
+  "name": "PeakPulse — Fitness & Diet Coach",
+  "short_name": "PeakPulse",
+  "description": "Personal Peak Physique Blueprint Workout Coach, AI Meal Photo Calorie Scanner & Progress Tracker",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
