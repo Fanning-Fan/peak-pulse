@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "peak-pulse-api",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2027-01-01",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "uziah-sync-db",
+      "database_id": "93322ec7-ce30-42de-b913-0cae6253fb8a"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  }
+}

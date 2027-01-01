@@ -110,7 +110,7 @@ export default function App() {
 
       setSyncStatus("Syncing...");
       try {
-        const res = await fetch("/api/sync", {
+        const res = await fetch("https://peak-pulse-api.uziah-eslit.workers.dev/api/sync", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
@@ -169,7 +169,7 @@ export default function App() {
     setAuthBusy(true);
     setAuthError("");
     try {
-      const res = await fetch("/api/sync", {
+      const res = await fetch("https://peak-pulse-api.uziah-eslit.workers.dev/api/sync", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -326,7 +326,7 @@ export default function App() {
       {/* Desktop Sidebar */}
       <aside className="desktop-sidebar">
         <div className="sidebar-brand">
-          <img src="/icons/icon.svg" alt="PeakPulse" className="brand-logo" />
+          <img src="./icons/icon.svg" alt="PeakPulse" className="brand-logo" />
           <div>
             <h1>PeakPulse</h1>
             <span>@{auth.handle}</span>
@@ -393,7 +393,7 @@ export default function App() {
         {/* Mobile / Compact Top Header */}
         <header className="top-bar">
           <div className="row-center gap-sm">
-            <img src="/icons/icon.svg" alt="PeakPulse" className="brand-logo-sm" />
+            <img src="./icons/icon.svg" alt="PeakPulse" className="brand-logo-sm" />
             <div>
               <strong className="top-brand-name">PeakPulse</strong>
               <span className="sync-dot-label">{syncStatus}</span>

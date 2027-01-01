@@ -89,7 +89,7 @@ export default function MealsView({
     setAnalyzing(true);
     setScanError("");
     try {
-      const res = await fetch("/api/analyze-meal", {
+      const res = await fetch("https://peak-pulse-api.uziah-eslit.workers.dev/api/analyze-meal", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
